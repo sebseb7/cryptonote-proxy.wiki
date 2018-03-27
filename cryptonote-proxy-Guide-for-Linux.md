@@ -115,3 +115,7 @@ One of the pool should be selected by default. Click on whichever pool you want 
 Until you close cryptonote-proxy, you can switch between pools without shutting down your miner or even add new pools to config.json.
 
 That’s it!
+
+***
+
+Prepared by Leafy @ 26th March 2018
