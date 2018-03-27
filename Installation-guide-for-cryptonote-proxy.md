@@ -60,3 +60,6 @@ Now run the miner
 At the end of the tutorial. Now you are able to enjoy the switching from coin to coin with just 1 single mouse click. 
 Thank you!
 
+***
+
+Prepared by Reeyon @ 26th March 2018
