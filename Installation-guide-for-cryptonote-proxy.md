@@ -1,13 +1,3 @@
-Installation guide for cryptonote-proxy (by seb)
-
-https://github.com/sebseb7/cryptonote-proxy
-
-Author: https://github.com/sebseb7
-
-Windows 10 x64
-
-***
-
 Download and install the latest nodejs version from https://nodejs.org/en/
 
 ![](https://imgur.com/Seky79x.png)
