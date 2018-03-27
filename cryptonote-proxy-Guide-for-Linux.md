@@ -34,7 +34,7 @@ We can now clone the latest version of cryptonote-proxy from github and install 
 
 Replace "cd ~" with your preferred install directory. Git will create a sub-directory under this directory. If there are no errors so far, then you have successfully installed cryptonote-proxy.
 
-![](https://imgur.com/VVW1vO0)
+![](https://i.imgur.com/VVW1vO0.png)
 
 ***
 
@@ -45,7 +45,7 @@ Copy the example config file, and open it up in nano (or your favorite text edit
     $ cp config.json_example config.json
     $ nano config.json
     
-![](https://imgur.com/89d1pZq)
+![](https://imgur.com/89d1pZq.png)
 
 > For Bash on Windows Users:
 > you can find your linux rootfs at: C:\Users\USERNAME\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_11erwerewfef\LocalState\rootfs
@@ -108,7 +108,7 @@ start cryptonote-proxy:
         
 Open up your browser to "localhost:2350" if cryptonote-proxy is located on the same machine, otherwise, replace localhost with the ip of the machine cryptonote-proxy is being run on. Enter “UserA” (or whatever you set it to) and hit load and you should see something similar to the screen below:
 
-![](https://imgur.com/7Iyk3Qy)
+![](https://imgur.com/7Iyk3Qy.png)
 
 One of the pool should be selected by default. Click on whichever pool you want to mine on and start the your miner.
 
