@@ -75,7 +75,7 @@ Configuring this is fairly straightforward if you have used mining software befo
 
 "url" is the url of the pool (for example: http://cryptoknight.cc/stellite/). If the pool supports it, this will also autofill your wallet info in its stat tracker.
 
-"api" is not implemented yet. so you can ignore this. In the future, this will allow you to pull additional statistics for display in cryptonight-proxy’s gui.
+"api" is the pool api where your proxy pull to display additional stats (for example: http://cryptoknight.cc/rpc/stellite/)
     
 Save the file once done (Press Ctrl-X in nano to exit and save).
 
