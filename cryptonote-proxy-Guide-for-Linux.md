@@ -84,15 +84,15 @@ Save the file once done (Press Ctrl-X in nano to exit and save).
 3. Configuring your mining software.
 
 If the proxy is being run on the same machine as the miner:
-    Point your pool address to "localhost:2349"
-    Set "UserA" (or whatever username you defined in the proxy) as your user/wallet address
-    Password is used to identify your worker in cryptonote-proxy.
-        
-In xmr-stak, your config.txt should have something like the following entry under "pool_list":
+Point your pool address to "localhost:2349".
+Set "UserA" (or whatever username you defined in the proxy) as your user/wallet address.
+Password is used to identify your worker in cryptonote-proxy.
+       
+In xmr-stak, your pools.txt should have something like the following entry under "pool_list":
 
-    {
-        "pool_address" : "localhost:2349", "wallet_address" : "userA", "pool_password" : "myRig1", "use_nicehash" : false, "use_tls" : false, "tls_fingerprint" : "", "pool_weight" : 1 
-    },
+`
+{"pool_address" : "localhost:2349", "wallet_address" : "userA", "rig_id" : "", "pool_password" : "myRig1", "use_nicehash" : false, "use_tls" : false, "tls_fingerprint" : "", "pool_weight" : 1 },
+`
 
 Any number of mining instances can be pointed to cryptonote-proxy.
 
